@@ -18,7 +18,7 @@ export const PERSONAL_INFO = {
   githubUsername: 'Sathvik31060',
   githubUrl: 'https://github.com/Sathvik31060',
   // Placeholder LinkedIn URL — replace with your live LinkedIn profile URL
-  linkedinUrl: 'https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME',
+  linkedinUrl:  "https://www.linkedin.com/in/sathvik-garigapati-a99b30295/",
   linkedinIsPlaceholder: true,
   resumePath: '/resume.pdf',
   heroIntro:

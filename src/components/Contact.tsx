@@ -221,7 +221,7 @@ export function Contact() {
                   <div className="min-w-0">
                     <p className="text-xs font-semibold text-slate-100">LinkedIn</p>
                     <p className="truncate font-mono text-[11px] text-slate-400">
-                      Placeholder URL
+                      linkedin.com/in/sathvik-garigapati-a99b30295
                     </p>
                   </div>
                 </div>
